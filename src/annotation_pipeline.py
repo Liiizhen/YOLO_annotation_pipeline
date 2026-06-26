@@ -299,9 +299,7 @@ def main():
     print("\n=== Pipeline Completed Successfully! ===")
     print(f"Data is ready in: {DATA_ROOT}/[train|valid|test]")
 
-    # Optional: cleanup temp dirs
-    shutil.rmtree(TEMP_IMG_DIR)
-    shutil.rmtree(TEMP_LBL_DIR)
+    # Keep temp aggregation dirs so --skip_labeling can re-split/augment later.
 
 if __name__ == "__main__":
     main()
